@@ -1,0 +1,30 @@
+{
+  "collections": [
+    {"id": "elegant-bracelet", "title": "Elegant Chain Bracelet", "desc": "18k gold, delicate links", "price": "P28,500+", "image": "images/jewelry/bracelet.png"},
+    {"id": "golden-bangle", "title": "Golden Bangle", "desc": "18k gold, classic smooth finish", "price": "P18,800+", "image": "images/jewelry/bracelet2.png"},
+    {"id": "textured-bracelet", "title": "Textured Link Bracelet", "desc": "18k gold, hand-crafted details", "price": "P25,400", "image": "images/jewelry/bracelet3.png"},
+    {"id": "luxury-bangle", "title": "Luxury Bangle Set", "desc": "18k gold, polished finish", "price": "P40,000+", "image": "images/jewelry/bracelet5.jpeg"},
+    {"id": "diamond-earrings", "title": "Diamond Drop Earrings", "desc": "18k gold, stunning brilliance", "price": "P18,900+", "image": "images/jewelry/earing4.png"},
+    {"id": "pearl-earrings", "title": "Pearl Stud Earrings", "desc": "18k gold, classic elegance", "price": "P9,800+", "image": "images/jewelry/earing5.png"},
+    {"id": "crystal-drops", "title": "Crystal Drop Earrings", "desc": "18k gold, sparkling design", "price": "P9,200+", "image": "images/jewelry/earring1.png"},
+    {"id": "gold-hoops", "title": "Gold Hoop Earrings", "desc": "18k gold, timeless style", "price": "P18,400+", "image": "images/jewelry/earring2.png"},
+    {"id": "elegant-studs", "title": "Elegant Gold Studs", "desc": "10k gold, lightweight comfort", "price": "P7,200+", "image": "images/jewelry/earring3.png"},
+    {"id": "pendant-chain", "title": "Pendant Necklace", "desc": "18k gold, delicate chain", "price": "P60,800+", "image": "images/jewelry/necklace1.jpeg"},
+    {"id": "layered-necklace", "title": "Layered Necklace", "desc": "18k gold, multi-strand elegance", "price": "P11,500+", "image": "images/jewelry/necklace2.png"},
+    {"id": "pearl-necklace", "title": "Pearl Strand Necklace", "desc": "18k gold accents, classic sophistication", "price": "P19,800+", "image": "images/jewelry/necklace3.png"},
+    {"id": "gold-chain", "title": "Gold Chain Necklace", "desc": "18k gold, bold statement piece", "price": "P28,500+", "image": "images/jewelry/necklace4.png"},
+    {"id": "charm-necklace", "title": "Charm Pendant Necklace", "desc": "18k gold, unique design", "price": "P9,800+", "image": "images/jewelry/necklace5.png"},
+    {"id": "beaded-necklace", "title": "Beaded Gold Necklace", "desc": "18k gold, textured beauty", "price": "P67,200+", "image": "images/jewelry/necklace6.jpeg"},
+    {"id": "cascade-chain", "title": "Cascade Chain Necklace", "desc": "18k gold, flowing design", "price": "P21,500+", "image": "images/jewelry/necklace7.png"}
+  ],
+  "bestsellers": [
+    {"id": "pendant-chain", "title": "Pendant Necklace", "desc": "18k gold, delicate chain", "price": "P60,800+", "image": "images/jewelry/necklace1.jpeg"},
+    {"id": "wedding-band", "title": "Classic Wedding Band", "desc": "18k gold, polished", "price": "P18,800+", "image": "images/jewelry/ring2.png"},
+    {"id": "gold-chain", "title": "Gold Chain Necklace", "desc": "18k gold, bold statement piece", "price": "P28,500+", "image": "images/jewelry/necklace4.png"},
+    {"id": "twisted-band", "title": "Twisted Gold Band", "desc": "18k gold, unique texture", "price": "P10,500+", "image": "images/jewelry/ring4.png"},
+    {"id": "gemstone-ring", "title": "Gemstone Gold Ring", "desc": "18k gold, vibrant color", "price": "P18,800+", "image": "images/jewelry/ring5.png"},
+    {"id": "statement-ring", "title": "Statement Gold Ring", "desc": "18k gold, bold design", "price": "P26,500+", "image": "images/jewelry/ring6.jpeg"},
+    {"id": "elegant-band", "title": "Elegant Band Ring", "desc": "10k gold, simple sophistication", "price": "P10,200+", "image": "images/jewelry/ring7.png"},
+    {"id": "modern-ring", "title": "Modern Gold Ring", "desc": "18k gold, contemporary style", "price": "P22,400+", "image": "images/jewelry/ring8.png"}
+  ]
+}
